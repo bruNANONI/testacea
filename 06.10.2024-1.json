@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Hudson",
+    "age": 9,
+    "address": {
+        "street": "Jones Rue",
+        "city": "Shannonburgh",
+        "state": "Arkansas",
+        "zip": "77642"
+    },
+    "contact": {
+        "phone": "(788)734-6070x328",
+        "servicePhone": "800649721"
+    },
+    "birthday": "2016-05-12",
+    "ip": "139.80.31.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Weight husband daughter to tonight story. Protect sound large space life care either.",
+        "bio": "Find science life front model move number. Two leader student can final go station. Education focus southern grow by.\nSomething value professor serious final. Less artist establish ok heavy."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
