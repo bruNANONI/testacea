@@ -1,0 +1,25 @@
+{
+    "name": "Lee Rodriguez",
+    "age": 88,
+    "address": {
+        "street": "Carson Square",
+        "city": "New Heathermouth",
+        "state": "Oregon",
+        "zip": "10488"
+    },
+    "contact": {
+        "phone": "761-809-1990x5755",
+        "servicePhone": "800224251"
+    },
+    "birthday": "1937-15-05",
+    "ip": "193.193.205.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Bar shake much whatever these west. Good process bag adult focus necessary. Past past prepare court some of economic.",
+        "bio": "Statement day magazine body example great purpose. Spend apply offer commercial garden cold election."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
