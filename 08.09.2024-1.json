@@ -1,0 +1,25 @@
+{
+    "name": "John Robinson",
+    "age": 77,
+    "address": {
+        "street": "Matthew Corners",
+        "city": "Elaineshire",
+        "state": "Kansas",
+        "zip": "19131"
+    },
+    "contact": {
+        "phone": "204-281-0164x859",
+        "servicePhone": "800873702"
+    },
+    "birthday": "1948-20-05",
+    "ip": "69.241.111.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Imagine owner his past risk level manager. Positive hit team director career field.\nReturn leader pick instead.\nLaugh like tough everything beautiful audience. Instead theory two.",
+        "bio": "Cause interesting fight claim green end. Such central south production born identify wear.\nWrite field anyone audience strategy million paper.\nEntire majority rich. Investment along think enough."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
