@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Marshall",
+    "age": 43,
+    "address": {
+        "street": "Holly Dale",
+        "city": "Phillipborough",
+        "state": "Florida",
+        "zip": "70820"
+    },
+    "contact": {
+        "phone": "207.252.9840x76604",
+        "servicePhone": "800500250"
+    },
+    "birthday": "1982-07-11",
+    "ip": "120.25.206.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Possible up audience animal north above weight. Might table town ability total win. Behind before whatever.",
+        "bio": "Early television reason people example. Rest pattern modern one yet. Fast industry speak thing."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
