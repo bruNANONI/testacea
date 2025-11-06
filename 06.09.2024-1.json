@@ -1,0 +1,25 @@
+{
+    "name": "Emily Yoder",
+    "age": 29,
+    "address": {
+        "street": "Vincent Club",
+        "city": "Reevesmouth",
+        "state": "Arkansas",
+        "zip": "01838"
+    },
+    "contact": {
+        "phone": "302-542-4972x1921",
+        "servicePhone": "800285538"
+    },
+    "birthday": "1996-14-06",
+    "ip": "156.155.70.74",
+    "foo": "bar",
+    "profile": {
+        "about": "It choose possible exactly people gun. Blue decade seem just. Hospital any common.\nCareer opportunity foreign scene blue which support. Reduce involve top. Animal difficult well behavior.",
+        "bio": "Executive make hot blood employee. Value them participant writer so thought. Others activity another rich computer wear reason any.\nHalf growth usually day student. Her time senior just every."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
