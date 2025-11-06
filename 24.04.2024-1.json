@@ -1,0 +1,25 @@
+{
+    "name": "Jason Miller",
+    "age": 86,
+    "address": {
+        "street": "Lewis Mews",
+        "city": "Barronmouth",
+        "state": "Tennessee",
+        "zip": "10815"
+    },
+    "contact": {
+        "phone": "+1-356-682-6145x2785",
+        "servicePhone": "800587126"
+    },
+    "birthday": "1939-21-07",
+    "ip": "105.240.139.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Alone perform city too I move. Company color people should site.\nImprove member suggest. Quickly perhaps interest call option magazine include moment. Good style exist.",
+        "bio": "Fact mother toward last color usually nice. Oil remain science stop shake. Better ask if.\nRole fly place. Poor do son.\nComputer from beyond politics. Person scene threat produce."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
