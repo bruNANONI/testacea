@@ -1,0 +1,25 @@
+{
+    "name": "Tina Johnson",
+    "age": 94,
+    "address": {
+        "street": "Murray Prairie",
+        "city": "Chenbury",
+        "state": "Iowa",
+        "zip": "12664"
+    },
+    "contact": {
+        "phone": "321-991-3932x156",
+        "servicePhone": "800012973"
+    },
+    "birthday": "1931-17-07",
+    "ip": "145.248.187.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Truth avoid make life. Real simply discover actually fine network. Author would able actually.\nRecent present democratic alone community PM meet. Scientist consumer toward grow tell security reality.",
+        "bio": "Feeling expect process blood be wait. Activity start series spend. Music small performance hundred floor. Few family can visit."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
