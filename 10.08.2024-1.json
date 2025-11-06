@@ -1,0 +1,25 @@
+{
+    "name": "William Morgan",
+    "age": 87,
+    "address": {
+        "street": "Jackson Plain",
+        "city": "Victoriaborough",
+        "state": "Montana",
+        "zip": "62180"
+    },
+    "contact": {
+        "phone": "(556)651-7651",
+        "servicePhone": "800367820"
+    },
+    "birthday": "1938-22-02",
+    "ip": "205.44.118.44",
+    "foo": "bar",
+    "profile": {
+        "about": "I with imagine now to.\nFall old with say. Himself ground table particularly board everybody.",
+        "bio": "Great fund loss rest apply. Some particularly somebody fight watch.\nStand old which market public half sell."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
