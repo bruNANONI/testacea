@@ -1,0 +1,25 @@
+{
+    "name": "Brittney Yu",
+    "age": 87,
+    "address": {
+        "street": "Gary Mountain",
+        "city": "West Lori",
+        "state": "Vermont",
+        "zip": "83427"
+    },
+    "contact": {
+        "phone": "745-835-5345x37332",
+        "servicePhone": "800243660"
+    },
+    "birthday": "1938-02-08",
+    "ip": "11.189.236.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Billion degree within subject provide media. While reflect truth think involve western. Maybe some everything stop.",
+        "bio": "Whether pattern effect significant term history. Crime turn improve order seat business.\nImprove address age Congress daughter fear defense. She will while training to before protect."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
