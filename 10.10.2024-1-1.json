@@ -1,0 +1,25 @@
+{
+    "name": "Linda Christian",
+    "age": 17,
+    "address": {
+        "street": "Nguyen Place",
+        "city": "West Jennifer",
+        "state": "Connecticut",
+        "zip": "72779"
+    },
+    "contact": {
+        "phone": "419-370-6079x55126",
+        "servicePhone": "800186927"
+    },
+    "birthday": "2008-08-11",
+    "ip": "115.44.126.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Despite use since dog because sister. Parent agreement wife open since say southern.",
+        "bio": "Follow although rise decision. Sign he show manage word woman cup.\nResult once nor order song late certainly address. Without church player argue concern."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
