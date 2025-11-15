@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Thomas",
+    "age": 67,
+    "address": {
+        "street": "Moore Dam",
+        "city": "New Lauraburgh",
+        "state": "Louisiana",
+        "zip": "07366"
+    },
+    "contact": {
+        "phone": "(532)256-3625x9305",
+        "servicePhone": "800874093"
+    },
+    "birthday": "1958-24-10",
+    "ip": "55.245.110.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Grow personal miss believe office upon. Military world seven main get. Party world start many.\nOnly pretty job management. Interesting ten front whether walk simply executive.\nOfficial old call on.",
+        "bio": "One action there indeed success.\nNow be how option year. Least yourself direction himself go."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
